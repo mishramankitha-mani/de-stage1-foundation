@@ -1,0 +1,10 @@
+1. Daily Practice Checklist (Linux, Git & SQL)
+Use this every study session—pick 1–2 items from the area you are focusing on, run the commands in your Ubuntu terminal (~/de-stage1-foundation), and finish with a GitHub commit.
+file Handeling and Data ingestataion 
+touch .gitignore
+grep -qxF 'data/raw/*' .gitignore || echo 'data/raw/*' >> .gitignore
+grep -qxF 'data/processed/*' .gitignore || echo 'data/processed/*' >> .gitignore
+grep -qxF 'databases/*.db' .gitignore || echo 'databases/*.db' >> .gitignore
+git add LEARNING_LOG.md .gitignore
+git commit -m "Day 02: Multi-format data ingestion, tar/gz extraction, and SQLite CSV import"
+git push
