@@ -1,0 +1,264 @@
+    1  ls
+    2  pwd
+    3  whoami
+    4  ls
+    5  cd
+    6  cd /home/bonami
+    7  ls
+    8  pwd
+    9  find -type d desktop 
+   10  find -type d Desktop 
+   11  find -type d -name Desktop 
+   12  find -type d -name mani_p
+   13  find /mnt/c/Users/bonami/Desktop -type d -name "mani_p"
+   14  cd /mnt/c/Users/bonami
+   15  ls
+   16  ln -s /mnt/c/Users/bonami/Downloads ~/win_downloads
+   17  ln -s /mnt/c/Users/bonami/Desktop ~/win_desktop
+   18  cd ~ && ls -la
+   19  ls
+   20  clear
+   21  ls
+   22  ls 
+   23  pwd
+   24  history
+   25  clear
+   26  sudo apt update && sudo apt install -y git sqlite3
+   27  git config --global user.name "mishramankitha-mani"
+   28  git config --global user.email "mishrasonu978@gmail.com"
+   29  mkdir -p ~/de-stage1-foundation/{01_linux_scripts,02_sql_queries,data}
+   30  cd ~/de-stage1-foundation
+   31  git init -b main
+   32  cat << 'EOF' > README.md
+This is stage one for learning Data Engineering & Dev-ops engineer 
+for stage 1 of this on plain linux system i install wsl ubuntu
+yeey i warking on windows linux command line 
+1st    wsl --install 
+2nd    wsl --list -online 
+3rd    wsl -l -v
+
+cat << 'EOF' > README.md
+This is stage one for learning Data Engineering & Dev-ops engineer 
+for stage 1 of this on plain linux system i install wsl ubuntu
+yeey i warking on windows linux command line 
+1st    wsl --install 
+2nd    wsl --list -online 
+3rd    wsl -l -v
+
+
+now on 4th pain ubuntu    wsl --install -d ubuntu 
+cat << 'EOF' > README.md
+This is stage one for learning Data Engineering & Dev-ops engineer 
+for stage 1 of this on plain linux system i install wsl ubuntu
+yeey i warking on windows linux command line 
+1st    wsl --install 
+2nd    wsl --list -online 
+3rd    wsl -l -v
+
+cat << 'EOF' > README.md
+This is stage one for learning Data Engineering & Dev-ops engineer 
+for stage 1 of this on plain linux system i install wsl ubuntu
+yeey i warking on windows linux command line 
+1st    wsl --install 
+2nd    wsl --list -online 
+3rd    wsl -l -v
+
+
+now on 4th pain ubuntu    wsl --install -d ubuntu 
+Step 1: Set Up Your Windows Environment (Day 0)
+Install these three free tools on your Windows machine to get an authentic Data Engineering workstation:
+
+WSL 2 (Windows Subsystem for Linux): Open Windows PowerShell as Administrator and run:
+
+# Data Engineering Foundation: Stage 1 (Linux, Git & SQL)
+Tracking my daily hands-on progress building core Data Engineering pipelines.
+
+   33  at << 'EOF' > README.md
+This is stage one for learning Data Engineering & Dev-ops engineer 
+for stage 1 of this on plain linux system i install wsl ubuntu
+yeey i warking on windows linux command line 
+1st    wsl --install 
+2nd    wsl --list -online 
+3rd    wsl -l -v
+
+cat << 'EOF' > README.md
+This is stage one for learning Data Engineering & Dev-ops engineer 
+for stage 1 of this on plain linux system i install wsl ubuntu
+yeey i warking on windows linux command line 
+1st    wsl --install 
+2nd    wsl --list -online 
+3rd    wsl -l -v
+
+
+now on 4th pain ubuntu    wsl --install -d ubuntu 
+cat << 'EOF' > README.md
+This is stage one for learning Data Engineering & Dev-ops engineer 
+for stage 1 of this on plain linux system i install wsl ubuntu
+yeey i warking on windows linux command line 
+1st    wsl --install 
+2nd    wsl --list -online 
+3rd    wsl -l -v
+
+cat << 'EOF' > README.md
+This is stage one for learning Data Engineering & Dev-ops engineer 
+for stage 1 of this on plain linux system i install wsl ubuntu
+yeey i warking on windows linux command line 
+1st    wsl --install 
+2nd    wsl --list -online 
+3rd    wsl -l -v
+
+
+now on 4th pain ubuntu    wsl --install -d ubuntu 
+Step 1: Set Up Your Windows Environment (Day 0)
+Install these three free tools on your Windows machine to get an authentic Data Engineering workstation:
+
+WSL 2 (Windows Subsystem for Linux): Open Windows PowerShell as Administrator and run:
+
+# Data Engineering Foundation: Stage 1 (Linux, Git & SQL)
+Tracking my daily hands-on progress building core Data Engineering pipelines.
+## Tech Stack
+- **OS:** Ubuntu Linux (WSL 2)
+- **Version Control:** Git & GitHub
+- **Database:** SQLite / PostgreSQL
+
+   34  cat README.md
+   35  ls
+   36  cat << 'EOF' > LEARNING_LOG.md
+## Day 01 - December 16, 2026
+- Set up Ubuntu Linux environment on Windows (WSL 2) and customized Bash prompt.
+- Initialized Git repository with structured folders for scripts, SQL queries, and raw data.
+- Built my first automated Linux shell script to inspect, clean, and deduplicate raw CSV records.
+EOF
+
+   37  cat << 'EOF' > data/raw_sales_day1.csv
+txn_id,customer_id,amount,status,region
+TXN-01,C-101,250.00,SUCCESS,NORTH
+TXN-02,C-102,120.50,SUCCESS,SOUTH
+TXN-03,C-103,NULL,FAILED,EAST
+TXN-01,C-101,250.00,SUCCESS,NORTH
+TXN-04,C-104,540.00,SUCCESS,WEST
+TXN-05,C-105,-99.00,CORRUPTED,NORTH
+EOF
+
+   38  cat << 'EOF' > 01_linux_scripts/clean_sales.sh
+#!/bin/bash
+# Automated Data Quality & Deduplication Script
+
+RAW_FILE="data/raw_sales_day1.csv"
+CLEAN_FILE="data/clean_sales_day1.csv"
+
+echo "--- Starting Data Cleaning Pipeline ---"
+echo "Raw row count (including header): $(wc -l < $RAW_FILE)"
+
+# Keep header, filter out FAILED/CORRUPTED rows, and remove exact duplicates
+head -n 1 $RAW_FILE > $CLEAN_FILE
+tail -n +2 $RAW_FILE | grep -Ev "FAILED|CORRUPTED" | sort -u >> $CLEAN_FILE
+
+echo "Clean row count (including header): $(wc -l < $CLEAN_FILE)"
+echo "--- Pipeline Complete! Output saved to $CLEAN_FILE ---"
+EOF
+
+   39  chmod +x 01_linux_scripts/clean_sales.sh
+   40  ./01_linux_scripts//clean_sales.sh 
+   41  cat data/clean_sales_day1.csv 
+   42  git status
+   43  git add .
+   44  git commit -m "Day 01: Built automated CSV cleaning shell script and project structure"
+   45  git remote add origin https://github.com/mishramankitha-mani/de-stage1-foundation
+   46  git push -u origin main
+   47  git remote -v
+   48  git push -u origin main
+   49  ls
+   50  cat data
+   51  ls data/
+   52  cat data/clean_sales_day1.csv 
+   53  cat data/raw_sales_day1.csv 
+   54  ls 
+   55  cd 
+   56  ls /mnt/c/users/bonami/Downloads
+   57  clean
+   58  clear
+   59  cd ~/de-stage1-foundation/
+   60  mkdir data/{raw, processed} databases
+   61  cp /mnt/c/Users/bonami/Downloads/*.csv data/raw/ 2>/dev/null
+   62  cp /mnt/c/Users/bonami/Downloads/*.json data/raw/ 2>/dev/null
+   63  cp /mnt/c/Users/bonami/Downloads/*.gz data/raw/ 2>/dev/null
+   64  ls -lh data/
+   65  ls -lh data/raw/
+   66  ls -lh data/
+   67  rm -rf "data/{raw," "processed}"
+   68  ls -lh data/
+   69  mkdir data/{raw,processed} databases
+   70  rm -rf "data/{processed}"
+   71  ls -lh data/
+   72  cp /mnt/c/Users/bonami/Downloads/*.gz data/raw/ 
+   73  cp /mnt/c/Users/bonami/Downloads/*.json data/raw/
+   74  cp /mnt/c/Users/bonami/Downloads/*.csv data/raw/ 
+   75  ls -lh data/raw
+   76  gunzip -k data/raw/twitter.tar.gz
+   77  ls -lh data/raw
+   78  tar -tf data/raw/twitter.tar
+   79  head tar -tf data/raw/twitter.tar
+   80  head -n 5 data/raw/twitter.tar
+   81  tar -xf data/raw/twitter.tar data/processed
+   82  ls -lh
+   83  rm -rf "data/{raw,processed}"
+   84  ls -lh
+   85  ls -lh data/
+   86  rm -rf data/{raw,processed}
+   87  ls -lh data/
+   88  mkdir data/{raw,processed}
+   89  ls -lh data/
+   90  cp /mnt/c/Users/bonami/Downloads/*.csv data/raw/ 
+   91  cp /mnt/c/Users/bonami/Downloads/*.json data/raw/
+   92  cp /mnt/c/Users/bonami/Downloads/*.gz data/raw/ 
+   93  ls -lh data/raw
+   94  gunzip data/raw/twitter.tar.gz
+   95  ls -lh data/raw
+   96  tar -xf data/raw/twitter.tar data/processed
+   97  ls -la data/
+   98  tar -xf twitter.tar data/raw/twitter.tar
+   99  tar -xf twitter.tar data/raw/
+  100  tar -tf data/raw/twitter.tar | head -n 10
+  101  tar -xf data/raw/twitter.tar -c data/processed
+  102  tar -xf data/raw/twitter.tar -C data/processed/
+  103  ls -la data/processed/
+  104  ls -la data/processed/twitter/
+  105  ls -la data/processed/twitter/ | head -n 8
+  106  ls -la data/processed/twitter/ | tail -n 8
+  107  head -n 12 data/processed/twitter/99841247.featnames 
+  108  tail -n 12 data/processed/twitter/99841247.featnames 
+  109  tar -xf data/raw/twitter.tar -C data/processed/
+  110  sqlite3 databases/chinese_tea.db << 'EOF'
+.mode csv
+.import data/raw/chinese-tea-dataset.csv my_table
+.tables
+SELECT COUNT(*) FROM my_table;
+EOF
+
+  111  ls databases/chinese_tea.db 
+  112  head -n 20 databases/chinese_tea.db 
+  113  clear
+  114  cat << 'EOF' > My_checklist.txt
+my first day for practice and setup ubantu & SQl 
+today i have created a Chinease tea sample database
+same time i solve a fix on sad server for linux running process 
+at similar space i am learnig linux and sql
+some of code i practice today 
+ls, lsof, ps auxf, journalctl -u, kill pid, fuser -v
+head, tair, ungzip, tar -xf 
+EOF
+
+  115  ls 
+  116  cat My_checklist.txt 
+  117  uniq My_checklist.txt 
+  118  uniq -c
+  119  uniq -c My_checklist.txt 
+  120  wc -l My_checklist.txt 
+  121  wc -w My_checklist.txt 
+  122  ps
+  123  systemctl
+  124  journalctl
+  125  top
+  126  crontab
+  127  history > today_code.txt

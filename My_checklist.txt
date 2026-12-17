@@ -1,0 +1,7 @@
+my first day for practice and setup ubantu & SQl 
+today i have created a Chinease tea sample database
+same time i solve a fix on sad server for linux running process 
+at similar space i am learnig linux and sql
+some of code i practice today 
+ls, lsof, ps auxf, journalctl -u, kill pid, fuser -v
+head, tair, ungzip, tar -xf 
