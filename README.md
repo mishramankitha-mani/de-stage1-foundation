@@ -1,6 +1,6 @@
-#learnig Stage 1 of Data Engineering 
+# learnig Stage 1 of Data Engineering 
 
-##linux is first base step for statring 
+## linux is first base step for statring 
  Ubuntu – One of the most beginner-friendly distros, widely used for personal and server use. It has great community support.
 
     CentOS (discontinued, replaced by AlmaLinux/Rocky Linux) – Previously a popular choice for servers, based on Red Hat Enterprise Linux (RHEL).
