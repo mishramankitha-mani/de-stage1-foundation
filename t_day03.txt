@@ -1,0 +1,438 @@
+    1  ls
+    2  pwd
+    3  whoami
+    4  ls
+    5  cd
+    6  cd /home/bonami
+    7  ls
+    8  pwd
+    9  clear
+   10  pwd
+   11  find -type d desktop 
+   12  find -type d Desktop 
+   13  find -type d -name Desktop 
+   14  find -type d -name mani_p
+   15  find /mnt/c/Users/bonami/Desktop -type d -name "mani_p"
+   16  cd /mnt/c/Users/bonami
+   17  ls
+   18  ln -s /mnt/c/Users/bonami/Downloads ~/win_downloads
+   19  ln -s /mnt/c/Users/bonami/Desktop ~/win_desktop
+   20  cd ~ && ls -la
+   21  ls
+   22  clear
+   23  ls
+   24  ls 
+   25  pwd
+   26  history
+   27  clear
+   28  sudo apt update && sudo apt install -y git sqlite3
+   29  git config --global user.name "mishramankitha-mani"
+   30  git config --global user.email "mishrasonu978@gmail.com"
+   31  mkdir -p ~/de-stage1-foundation/{01_linux_scripts,02_sql_queries,data}
+   32  cd ~/de-stage1-foundation
+   33  git init -b main
+   34  cat << 'EOF' > README.md
+   35  This is stage one for learning Data Engineering & Dev-ops engineer 
+   36  for stage 1 of this on plain linux system i install wsl ubuntu
+   37  yeey i warking on windows linux command line 
+   38  1st    wsl --install 
+   39  2nd    wsl --list -online 
+   40  3rd    wsl -l -v
+   41  cat << 'EOF' > README.md
+   42  This is stage one for learning Data Engineering & Dev-ops engineer 
+   43  for stage 1 of this on plain linux system i install wsl ubuntu
+   44  yeey i warking on windows linux command line 
+   45  1st    wsl --install 
+   46  2nd    wsl --list -online 
+   47  3rd    wsl -l -v
+   48  now on 4th pain ubuntu    wsl --install -d ubuntu 
+   49  cat << 'EOF' > README.md
+   50  This is stage one for learning Data Engineering & Dev-ops engineer 
+   51  for stage 1 of this on plain linux system i install wsl ubuntu
+   52  yeey i warking on windows linux command line 
+   53  1st    wsl --install 
+   54  2nd    wsl --list -online 
+   55  3rd    wsl -l -v
+   56  cat << 'EOF' > README.md
+   57  This is stage one for learning Data Engineering & Dev-ops engineer 
+   58  for stage 1 of this on plain linux system i install wsl ubuntu
+   59  yeey i warking on windows linux command line 
+   60  1st    wsl --install 
+   61  2nd    wsl --list -online 
+   62  3rd    wsl -l -v
+   63  now on 4th pain ubuntu    wsl --install -d ubuntu 
+   64  Step 1: Set Up Your Windows Environment (Day 0)
+   65  Install these three free tools on your Windows machine to get an authentic Data Engineering workstation:
+   66  WSL 2 (Windows Subsystem for Linux): Open Windows PowerShell as Administrator and run:
+   67  # Data Engineering Foundation: Stage 1 (Linux, Git & SQL)
+   68  Tracking my daily hands-on progress building core Data Engineering pipelines.
+   69  at << 'EOF' > README.md
+   70  This is stage one for learning Data Engineering & Dev-ops engineer 
+   71  for stage 1 of this on plain linux system i install wsl ubuntu
+   72  yeey i warking on windows linux command line 
+   73  1st    wsl --install 
+   74  2nd    wsl --list -online 
+   75  3rd    wsl -l -v
+   76  cat << 'EOF' > README.md
+   77  This is stage one for learning Data Engineering & Dev-ops engineer 
+   78  for stage 1 of this on plain linux system i install wsl ubuntu
+   79  yeey i warking on windows linux command line 
+   80  1st    wsl --install 
+   81  2nd    wsl --list -online 
+   82  3rd    wsl -l -v
+   83  now on 4th pain ubuntu    wsl --install -d ubuntu 
+   84  cat << 'EOF' > README.md
+   85  This is stage one for learning Data Engineering & Dev-ops engineer 
+   86  for stage 1 of this on plain linux system i install wsl ubuntu
+   87  yeey i warking on windows linux command line 
+   88  1st    wsl --install 
+   89  2nd    wsl --list -online 
+   90  3rd    wsl -l -v
+   91  cat << 'EOF' > README.md
+   92  This is stage one for learning Data Engineering & Dev-ops engineer 
+   93  for stage 1 of this on plain linux system i install wsl ubuntu
+   94  yeey i warking on windows linux command line 
+   95  1st    wsl --install 
+   96  2nd    wsl --list -online 
+   97  3rd    wsl -l -v
+   98  now on 4th pain ubuntu    wsl --install -d ubuntu 
+   99  Step 1: Set Up Your Windows Environment (Day 0)
+  100  Install these three free tools on your Windows machine to get an authentic Data Engineering workstation:
+  101  WSL 2 (Windows Subsystem for Linux): Open Windows PowerShell as Administrator and run:
+  102  # Data Engineering Foundation: Stage 1 (Linux, Git & SQL)
+  103  Tracking my daily hands-on progress building core Data Engineering pipelines.
+  104  ## Tech Stack
+  105  - **OS:** Ubuntu Linux (WSL 2)
+  106  - **Version Control:** Git & GitHub
+  107  - **Database:** SQLite / PostgreSQL
+  108  cat README.md
+  109  ls
+  110  cat << 'EOF' > LEARNING_LOG.md
+  111  ## Day 01 - December 16, 2026
+  112  - Set up Ubuntu Linux environment on Windows (WSL 2) and customized Bash prompt.
+  113  - Initialized Git repository with structured folders for scripts, SQL queries, and raw data.
+  114  - Built my first automated Linux shell script to inspect, clean, and deduplicate raw CSV records.
+  115  EOF
+  116  cat << 'EOF' > data/raw_sales_day1.csv
+  117  txn_id,customer_id,amount,status,region
+  118  TXN-01,C-101,250.00,SUCCESS,NORTH
+  119  TXN-02,C-102,120.50,SUCCESS,SOUTH
+  120  TXN-03,C-103,NULL,FAILED,EAST
+  121  TXN-01,C-101,250.00,SUCCESS,NORTH
+  122  TXN-04,C-104,540.00,SUCCESS,WEST
+  123  TXN-05,C-105,-99.00,CORRUPTED,NORTH
+  124  EOF
+  125  cat << 'EOF' > 01_linux_scripts/clean_sales.sh
+  126  #!/bin/bash
+  127  # Automated Data Quality & Deduplication Script
+  128  RAW_FILE="data/raw_sales_day1.csv"
+  129  CLEAN_FILE="data/clean_sales_day1.csv"
+  130  echo "--- Starting Data Cleaning Pipeline ---"
+  131  echo "Raw row count (including header): $(wc -l < $RAW_FILE)"
+  132  # Keep header, filter out FAILED/CORRUPTED rows, and remove exact duplicates
+  133  head -n 1 $RAW_FILE > $CLEAN_FILE
+  134  tail -n +2 $RAW_FILE | grep -Ev "FAILED|CORRUPTED" | sort -u >> $CLEAN_FILE
+  135  echo "Clean row count (including header): $(wc -l < $CLEAN_FILE)"
+  136  echo "--- Pipeline Complete! Output saved to $CLEAN_FILE ---"
+  137  EOF
+  138  chmod +x 01_linux_scripts/clean_sales.sh
+  139  ./01_linux_scripts//clean_sales.sh 
+  140  cat data/clean_sales_day1.csv 
+  141  git status
+  142  git add .
+  143  git commit -m "Day 01: Built automated CSV cleaning shell script and project structure"
+  144  git remote add origin https://github.com/mishramankitha-mani/de-stage1-foundation
+  145  git push -u origin main
+  146  git remote -v
+  147  git push -u origin main
+  148  ls
+  149  cat data
+  150  ls data/
+  151  cat data/clean_sales_day1.csv 
+  152  cat data/raw_sales_day1.csv 
+  153  ls 
+  154  cd 
+  155  ls /mnt/c/users/bonami/Downloads
+  156  clean
+  157  clear
+  158  cd ~/de-stage1-foundation/
+  159  mkdir data/{raw, processed} databases
+  160  cp /mnt/c/Users/bonami/Downloads/*.csv data/raw/ 2>/dev/null
+  161  cp /mnt/c/Users/bonami/Downloads/*.json data/raw/ 2>/dev/null
+  162  cp /mnt/c/Users/bonami/Downloads/*.gz data/raw/ 2>/dev/null
+  163  ls -lh data/
+  164  ls -lh data/raw/
+  165  ls -lh data/
+  166  rm -rf "data/{raw," "processed}"
+  167  ls -lh data/
+  168  mkdir data/{raw,processed} databases
+  169  rm -rf "data/{processed}"
+  170  ls -lh data/
+  171  cp /mnt/c/Users/bonami/Downloads/*.gz data/raw/ 
+  172  cp /mnt/c/Users/bonami/Downloads/*.json data/raw/
+  173  cp /mnt/c/Users/bonami/Downloads/*.csv data/raw/ 
+  174  ls -lh data/raw
+  175  gunzip -k data/raw/twitter.tar.gz
+  176  ls -lh data/raw
+  177  tar -tf data/raw/twitter.tar
+  178  head tar -tf data/raw/twitter.tar
+  179  head -n 5 data/raw/twitter.tar
+  180  tar -xf data/raw/twitter.tar data/processed
+  181  ls -lh
+  182  rm -rf "data/{raw,processed}"
+  183  ls -lh
+  184  ls -lh data/
+  185  rm -rf data/{raw,processed}
+  186  ls -lh data/
+  187  mkdir data/{raw,processed}
+  188  ls -lh data/
+  189  cp /mnt/c/Users/bonami/Downloads/*.csv data/raw/ 
+  190  cp /mnt/c/Users/bonami/Downloads/*.json data/raw/
+  191  cp /mnt/c/Users/bonami/Downloads/*.gz data/raw/ 
+  192  ls -lh data/raw
+  193  gunzip data/raw/twitter.tar.gz
+  194  ls -lh data/raw
+  195  tar -xf data/raw/twitter.tar data/processed
+  196  ls -la data/
+  197  tar -xf twitter.tar data/raw/twitter.tar
+  198  tar -xf twitter.tar data/raw/
+  199  tar -tf data/raw/twitter.tar | head -n 10
+  200  tar -xf data/raw/twitter.tar -c data/processed
+  201  tar -xf data/raw/twitter.tar -C data/processed/
+  202  ls -la data/processed/
+  203  ls -la data/processed/twitter/
+  204  ls -la data/processed/twitter/ | head -n 8
+  205  ls -la data/processed/twitter/ | tail -n 8
+  206  head -n 12 data/processed/twitter/99841247.featnames 
+  207  tail -n 12 data/processed/twitter/99841247.featnames 
+  208  tar -xf data/raw/twitter.tar -C data/processed/
+  209  sqlite3 databases/chinese_tea.db << 'EOF'
+  210  .mode csv
+  211  .import data/raw/chinese-tea-dataset.csv my_table
+  212  .tables
+  213  SELECT COUNT(*) FROM my_table;
+  214  EOF
+  215  ls databases/chinese_tea.db 
+  216  head -n 20 databases/chinese_tea.db 
+  217  clear
+  218  cat << 'EOF' > My_checklist.txt
+  219  my first day for practice and setup ubantu & SQl 
+  220  today i have created a Chinease tea sample database
+  221  same time i solve a fix on sad server for linux running process 
+  222  at similar space i am learnig linux and sql
+  223  some of code i practice today 
+  224  ls, lsof, ps auxf, journalctl -u, kill pid, fuser -v
+  225  head, tair, ungzip, tar -xf 
+  226  EOF
+  227  ls 
+  228  cat My_checklist.txt 
+  229  uniq My_checklist.txt 
+  230  uniq -c
+  231  uniq -c My_checklist.txt 
+  232  wc -l My_checklist.txt 
+  233  wc -w My_checklist.txt 
+  234  ps
+  235  systemctl
+  236  journalctl
+  237  top
+  238  crontab
+  239  history > today_code.txt
+  240  head -n 12 today_code.txt 
+  241  tail -n 12 today_code.txt 
+  242  cat << 'EOF' >> LEARNING_LOG.md
+  243  ## Day 02 - December 17, 2026
+  244  - Organized `data/raw/`, `data/processed/`, and `databases/` folders (fixed Linux brace expansion syntax without spaces).
+  245  - Copied multi-format datasets (`.csv`, `.json`, `.gz`, `.tar`) from Windows Downloads into WSL (`/mnt/c/Users/bonami/Downloads`).
+  246  - Practiced archive handling: extracted `.tar` with `-C` and decompressed `.gz` while keeping the original archive (`gunzip -k`).
+  247  - Created my first SQLite database (`databases/chinese_tea.db`), imported `chinese-tea-dataset.csv`, and verified row counts and table schema.
+  248  EOF
+  249  ls
+  250  git init
+  251  git status
+  252  git add .
+  253  touch .gitignore
+  254  grep -qxF 'data/raw/*' .gitignore || echo 'data/raw/*' >> .gitignore
+  255  grep -qxF 'data/processed/*' .gitignore || echo 'data/processed/*' >> .gitignore
+  256  grep -qxF 'databases/*.db' .gitignore || echo 'databases/*.db' >> .gitignore
+  257  git add LEARNING_LOG.md .gitignore
+  258  git commit -m "Day 02: Multi-format data ingestion, tar/gz extraction, and SQLite CSV import"
+  259  git push
+  260  git reset --soft HEAD~1
+  261  git rm -r --cached data/raw data/processed databases
+  262  git status 
+  263  touch .gitignore
+  264  grep -qxF 'data/raw/*' .gitignore || echo 'data/raw/*' >> .gitignore
+  265  grep -qxF 'data/processed/*' .gitignore || echo 'data/processed/*' >> .gitignore
+  266  grep -qxF 'databases/*.db' .gitignore || echo 'databases/*.db' >> .gitignore
+  267  git add LEARNING_LOG.md .gitignore
+  268  git commit -m "Day 02: Update learning log and ignore large raw datasets"
+  269  git push
+  270  mkdir proj_m
+  271  cat <<'EOF'> proj_m/learni.txt
+  272  1. Daily Practice Checklist (Linux, Git & SQL)
+  273  Use this every study session—pick 1–2 items from the area you are focusing on, run the commands in your Ubuntu terminal (~/de-stage1-foundation), and finish with a GitHub commit.
+  274  file Handeling and Data ingestataion 
+  275  touch .gitignore
+  276  grep -qxF 'data/raw/*' .gitignore || echo 'data/raw/*' >> .gitignore
+  277  grep -qxF 'data/processed/*' .gitignore || echo 'data/processed/*' >> .gitignore
+  278  grep -qxF 'databases/*.db' .gitignore || echo 'databases/*.db' >> .gitignore
+  279  git add LEARNING_LOG.md .gitignore
+  280  git commit -m "Day 02: Multi-format data ingestion, tar/gz extraction, and SQLite CSV import"
+  281  git push
+  282  EOF
+  283  git status 
+  284  git add proj_m/
+  285  git commit -m "Day 2 lear file heandeling and data ingestion"
+  286  git push
+  287  cd ..
+  288  ls
+  289  mkdir dev-ops-foundation
+  290  cd ~/dov-ops-foundatopn
+  291  ls
+  292  cd ~/dev-ops-foundatopn
+  293  cd ~/dev-ops-foundation
+  294  ls
+  295  mkdir dev_day
+  296  mkdir dev_day/Day_01
+  297  touch dev_day/Day_01/Greet_01.py
+  298  cat dev_day/Day_01/Greet_01.py 
+  299  cat <<'EOF'> dev_day/Day_01/Greet_01.py 
+  300  #this program is for greeting 
+  301  def greet(name):
+  302      Print(f/'Hello {name} Welcome to day 1 of Devops')
+  303  name = input('Please share your name')
+  304  greet(name)
+  305  cat <<'EOF'> dev_day/Day_01/Greet_01.py 
+  306  #this program is for greeting 
+  307  def greet(name):
+  308      Print(f'Hello {name} Welcome to day 1 of Devops')
+  309  name = input('Please share your name')
+  310  greet(name)
+  311  EOF
+  312  python --version
+  313  python dev_day/Day_01/Greet_01.py 
+  314  python3 dev_day/Day_01/Greet_01.py 
+  315  cat <<'EOF'> dev_day/Day_01/Greet_01.py 
+  316  #this program is for greeting 
+  317  def greet(name):
+  318      Print(f/'Hello {name} Welcome to day 1 of Devops')
+  319  name = input('Please share your name')
+  320  greet(name)
+  321  cat <<'EOF'> dev_day/Day_01/Greet_01.py 
+  322  #this program is for greeting 
+  323  def greet(name):
+  324      Print(f'Hello {name} Welcome to day 1 of Devops')
+  325  greet()
+  326  EOF
+  327  cat <<'EOF'> dev_day/Day_01/Greet_01.py 
+  328  #this program is for greeting 
+  329  def greet(name):
+  330      Print(f/'Hello {name} Welcome to day 1 of Devops')
+  331  name = input('Please share your name')
+  332  greet(name)
+  333  cat <<'EOF'> dev_day/Day_01/Greet_01.py 
+  334  #this program is for greeting 
+  335  def greet(name):
+  336      Print(f'Hello {name} Welcome to day 1 of Devops')
+  337  greet()
+  338  cat <<'EOF'> dev_day/Day_01/Greet_01.py 
+  339  #this program is for greeting 
+  340  def greet(name):
+  341      Print(f/'Hello {name} Welcome to day 1 of Devops')
+  342  name = input('Please share your name')
+  343  greet(name)
+  344  cat <<'EOF'> dev_day/Day_01/Greet_01.py 
+  345  #this program is for greeting 
+  346  def greet():
+  347      name = input('Please share your name : ')
+  348      print(f'Hello {name}! Welcome Day 1 of Devops')
+  349  greet()
+  350  EOF
+  351  EOF
+  352  cat dev_day/Day_01/Greet_01.py 
+  353  cat <<'EOF'> dev_day/Day_01/Greet_01.py  
+  354  #this program is for greeting 
+  355  def greet():
+  356      name = input('Please share your name : ')
+  357      print(f'Hello {name}! Welcome Day 1 of Devops')
+  358  greet()
+  359  EOF
+  360  cat dev_day/Day_01/Greet_01.py 
+  361  python3 dev_day/Day_01/Greet_01.py 
+  362  git init
+  363  git stuatus
+  364  git status
+  365  git remote add origin https://github.com/mishramankitha-mani/Dev-ops_technicals
+  366  git add.
+  367  git add .
+  368  git push
+  369  git push -u origin main
+  370  git commit -m "Initial commit: add dev_day folder"
+  371  git branch -M main
+  372  git push -u origin main
+  373  git pull origin main --allow-unrelated-histories --no-edit
+  374  git status
+  375  ls
+  376  ls dev_day/Day_01/Greet_01.py 
+  377  git branch
+  378  git add .
+  379  git commit -m "Initial commit: add dev_day folder"
+  380  git push -u origin main
+  381  cd dev_day/
+  382  ls
+  383  git status
+  384  cd ~/dev-ops-foundation
+  385  git pull origin main --allow-unrelated-histories --no-rebase --no-edit
+  386  ls
+  387  git push -u origin main
+  388  lsblk
+  389  find . -maxdepth 2 -type d
+  390  git log
+  391  clear
+  392  whoami
+  393  ls
+  394  cd ~/ de-stage1-foundation
+  395  ls -lh databases/
+  396  cd ~/de-stage1-foundation
+  397  ls -lh
+  398  ls -lh databases/
+  399  ls databases/
+  400  wc -l databases/chinese_tea.db 
+  401  head -5 databases/chinese_tea.db 
+  402  ls
+  403  ls proj_m/
+  404  cat proj_m/learni.txt 
+  405  cat today_code.txt 
+  406  clear
+  407  ls
+  408  find -type f -iname "*.md"
+  409  ls 01_linux_scripts/
+  410  cat 01_linux_scripts/clean_sales.sh 
+  411  uniq -d My_checklist.txt 
+  412  uniq -c My_checklist.txt 
+  413  ls 
+  414  uniq -c today_code.txt 
+  415  clear 
+  416  sudo ls /dev/which sudo
+  417  clear
+  418  cat <<'EOF' > learn_D3.md
+  NAME      STATE           VERSION
+* Ubuntu    Running         2
+PS C:\Users\bonami> wsl -u root
+root@DESKTOP-LOMKU1F:/mnt/c/Users/bo****# bonami
+bo****: command not found
+root@DESKTOP-LOMKU1F:/mnt/c/Users/bo****# ls /home
+mna*****
+root@DESKTOP-LOMKU1F:/mnt/c/Users/bo****# passwd bonami
+New password:
+Retype new password:
+passwd: password updated successfully
+root@DESKTOP-LOMKU1F:/mnt/c/Users/bo****# exit
+logout
+PS C:\Users\bo****> wsl --shoutdown
+i have forgotten my user powwrd of new linux 
+i have update it 
+EOF
+
+  419  history
+  420  history >> t_day03.txt
