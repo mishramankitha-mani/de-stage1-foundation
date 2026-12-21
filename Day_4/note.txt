@@ -1,0 +1,26 @@
+01-Engineering Foundations
+Git, GitHub, Linux, Bash, developer toolchain
+
+02-Programming & Databases
+Advanced Python, SQL, PostgreSQL, testing
+
+03-Core Data Engineering
+ETL, ELT, APIs, data modeling, warehousing
+
+04-Big Data Engineering
+Apache Spark, PySpark, distributed computing
+
+05-Workflow Orchestration
+Apache Airflow, dbt, pipeline monitoring
+
+06-Real-Time Data Engineering
+Apache Kafka, streaming, event processing
+
+07-Cloud Data Engineering
+AWS / Azure / GCP, storage, cloud warehouses
+
+08-Production Engineering
+Docker, CI/CD, security, observability
+
+09-Industry-Level Projects
+End-to-end pipelines, system design, interview preparation

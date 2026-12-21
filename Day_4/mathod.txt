@@ -1,0 +1,28 @@
+1. Our learning methodology
+Every small topic in this module will follow the same learning cycle.
+ 01-Root-level understanding
+ What is it? Why does it exist? What problem does it solve?
+
+ 02-Technical understanding
+ How does it work internally?
+
+ 03-Real-world application
+ How do Data Engineers use it in production?
+
+ 04-Guided practical
+ Implement it together, command by command.
+
+
+ 05-Independent practical
+ Solve a problem without looking at the solution.
+
+ 06-Break and recover
+ Intentionally create errors and learn to fix them.
+
+ 07-Knowledge assessment
+ MCQs, theoretical questions and scenario-based interviews.
+
+ 08-Revision and retention
+ Explain the concept in your own words and revisit it later.
+
+We will not consider a topic completed just because you have successfully executed a command. You should also understand what changed, why it changed and how to undo it.
