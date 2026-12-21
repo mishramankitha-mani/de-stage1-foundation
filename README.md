@@ -39,3 +39,6 @@ File extension: A naming convention indicating an intended format, not a convers
 2.7	Practical troubleshooting
 2.8	Assessment
 
+## Remember: A file system is one of the mechanisms through which an operating system manages persistent data.
+## Lifelong engineering principle: Preserve your source data so that you can reproduce your results.
+
