@@ -28,4 +28,14 @@ Root directory: The topmost directory of a file system hierarchy.
 File extension: A naming convention indicating an intended format, not a conversion mechanism.
 
 
+# Day 2 learning roadmap
+## Lesson	Topic
+2.1	File system fundamentals
+2.2	Files, directories and root directory
+2.3	Absolute and relative paths
+2.4	Current working directory
+2.5	Environment variables
+2.6	PATH and executable discovery
+2.7	Practical troubleshooting
+2.8	Assessment
 
