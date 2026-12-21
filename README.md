@@ -14,3 +14,18 @@
     Kali Linux – Designed for cybersecurity and penetration testing.
 
     Alpine Linux – A lightweight, security-focused distro often used in containe
+
+# learning on day 4 with file system and memory processing and program management 
+
+
+MODULE 1 - DAY 2 REVISION
+
+Program: A set of instructions.
+Process: A running instance of a program.
+File system: A mechanism for organizing and managing stored files.
+Metadata: Information describing other data.
+Root directory: The topmost directory of a file system hierarchy.
+File extension: A naming convention indicating an intended format, not a conversion mechanism.
+
+
+
