@@ -57,15 +57,22 @@ Path.cwd(): Current working directory.
 
 
 ## Q1. Absolute path vs relative path
-## Original score: 1.5/2
+### Original score: 1.5/2
 
 Your answer: Absolute path is a complete address of a file or directory, while relative path is connected with the current directory, moving inside from the current directory.
 
 Interview-ready answer: An absolute path specifies the complete location of a file or directory starting from the root, whereas a relative path specifies its location with respect to a starting directory, typically the current working directory.
 
 ## Q2. Current working directory vs script location
-## Original score: 1.5/2
+### Original score: 1.5/2
 
 Your definition of the current working directory was correct. However, the script location is not necessarily the directory from which we execute the script.
 
 ## Remember for life: Where a program is stored and where a program is executed from are two different concepts.
+
+## Q3. Scheduler troubleshooting
+### Original score: 1.5/2
+
+You correctly identified that an incorrect path could cause the failure. You also suggested using pathlib.
+
+However, using pathlib alone does not guarantee that your program will work from every directory.
