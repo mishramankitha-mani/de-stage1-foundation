@@ -55,3 +55,10 @@ __file__: Script file path when available.
 Path.cwd(): Current working directory.
 / operator: Joins path components.
 
+
+# Q1. Absolute path vs relative path
+## Original score: 1.5/2
+
+Your answer: Absolute path is a complete address of a file or directory, while relative path is connected with the current directory, moving inside from the current directory.
+
+Interview-ready answer: An absolute path specifies the complete location of a file or directory starting from the root, whereas a relative path specifies its location with respect to a starting directory, typically the current working directory.
