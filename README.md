@@ -76,3 +76,8 @@ Your definition of the current working directory was correct. However, the scrip
 You correctly identified that an incorrect path could cause the failure. You also suggested using pathlib.
 
 However, using pathlib alone does not guarantee that your program will work from every directory.
+
+Also investigate whether the scheduler is running under a different user account with different permissions.
+Now the file location is constructed using the script's location instead of the current working directory.
+
+Engineering principle: Identify the root cause before implementing the solution.
