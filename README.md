@@ -87,3 +87,14 @@ Engineering principle: Identify the root cause before implementing the solution.
 Mani, your understanding of pathlib has improved considerably. You have correctly completed all five output predictions and marked all nine practical tasks as completed.
 
 There are two minor technical corrections we need to address before proceeding.
+
+## Q1. String vs Path object — 2/2
+Your understanding is correct.
+
+A string represents textual data, whereas a Path object represents a file system path and provides specialized functionality for manipulating it.
+## Remember: A Path object is not simply a string containing an address. It is an object with specialized properties and methods for working with paths.
+
+## Q3. Does creating a Path object create a file? — 2/2
+Correct.
+
+The Path() constructor represents a location. The .touch() method creates an empty file if it does not exist, assuming the parent directory exists and permissions allow it.
