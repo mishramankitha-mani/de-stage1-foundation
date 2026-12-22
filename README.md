@@ -81,3 +81,9 @@ Also investigate whether the scheduler is running under a different user account
 Now the file location is constructed using the script's location instead of the current working directory.
 
 Engineering principle: Identify the root cause before implementing the solution.
+
+
+# Day 4 — Practical 2 Assessment & Feedback
+Mani, your understanding of pathlib has improved considerably. You have correctly completed all five output predictions and marked all nine practical tasks as completed.
+
+There are two minor technical corrections we need to address before proceeding.
