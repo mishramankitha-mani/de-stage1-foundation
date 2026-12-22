@@ -42,3 +42,16 @@ File extension: A naming convention indicating an intended format, not a convers
 ## Remember: A file system is one of the mechanisms through which an operating system manages persistent data.
 ## Lifelong engineering principle: Preserve your source data so that you can reproduce your results.
 
+# Day 4 Learning of Pathlib and os modules 
+
+PATHLIB REVISION NOTES
+
+Path: Object representing a file system path.
+PurePosixPath: Linux-style path manipulation without filesystem access.
+.parent: Immediate parent path.
+.parents[n]: Zero-based ancestor indexing.
+.resolve(): Resolved absolute path.
+__file__: Script file path when available.
+Path.cwd(): Current working directory.
+/ operator: Joins path components.
+
