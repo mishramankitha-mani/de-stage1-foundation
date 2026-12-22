@@ -94,7 +94,14 @@ Your understanding is correct.
 A string represents textual data, whereas a Path object represents a file system path and provides specialized functionality for manipulating it.
 ## Remember: A Path object is not simply a string containing an address. It is an object with specialized properties and methods for working with paths.
 
-## Q3. Does creating a Path object create a file? — 2/2
+## Q2. Does creating a Path object create a file? — 2/2
 Correct.
 
 The Path() constructor represents a location. The .touch() method creates an empty file if it does not exist, assuming the parent directory exists and permissions allow it.
+
+## Q3. Why use Path(__file__).resolve() in ETL pipelines? — 1.5/2
+Your understanding is mostly correct.
+
+However, you mentioned accessing files from the current working directory.
+
+## The main purpose of this technique is to construct paths independently of the current working directory.
