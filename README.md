@@ -68,7 +68,7 @@ Interview-ready answer: An absolute path specifies the complete location of a fi
 
 Your definition of the current working directory was correct. However, the script location is not necessarily the directory from which we execute the script.
 
-## Remember for life: Where a program is stored and where a program is executed from are two different concepts.
+### Remember for life: Where a program is stored and where a program is executed from are two different concepts.
 
 ## Q3. Scheduler troubleshooting
 ### Original score: 1.5/2
